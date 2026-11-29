@@ -1,0 +1,6 @@
+__pycache__/
+*.dll
+*.log
+*.before-dungeons-login-fix
+*.zip
+.DS_Store
